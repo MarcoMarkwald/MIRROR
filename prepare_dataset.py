@@ -44,7 +44,7 @@ BUILD = {
 ACTIVITY_RULES = {
     "ppg-chest": {"valid": (1, 2, 3, 4, 5, 6, 7, 8), "offset": 1},
     "ppg-wrist": {"valid": (1, 2, 3, 4, 5, 6, 7, 8), "offset": 1},
-    "mmash": {"valid": (2, 3, 4, 5, 6, 7), "offset": 2},
+    "mmash": {"valid": (1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11), "offset": 1},
 }
 
 
