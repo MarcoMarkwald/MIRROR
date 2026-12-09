@@ -91,3 +91,11 @@ same recording, including at test time. No labels and no training-subject
 data enter it. This corresponds to a device calibrating against a recording
 rather than to strictly per-window inference, and is stated as a limitation
 in the paper.
+
+## Affiliation
+The source code is being published in affiliation with the Data Science and Intelligent Systems Group (DSIS), University of Bonn, Germany (https://www.uni-bonn.de) and the Lamarr Institute for Machine Learning and Artificial Intelligence, Bonn, Germany (https://lamarr-institute.org/).
+
+
+## Acknowledgements
+This work was partially funded by the German Federal Ministry of Research,
+Technology and Space (BMFTR) (“SecureNeuroAI”, 16KIS2345K).
